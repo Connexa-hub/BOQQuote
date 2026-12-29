@@ -4,3 +4,5 @@ Offline estimate, BOQ, invoice, tasks, reminders and daily-life tools for everyo
 
 Download the latest APK from Releases.
 
+Website: https://connexahub.dpdns.org
+Contact BOQQuote: boqquote@connexahub.dpdns.org
